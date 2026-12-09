@@ -19,7 +19,7 @@ Apply for a bus pass at the transport office with your fee receipt.
 The current fee structure is available from the accounts office and the student portal. Students should contact the accounts office for the latest fee details.
 
 ## IT department
-The IT department is located in the main academic block. Students can contact the department office during college working hours.
+The IT department is located in the Radha Krishnan block. Students can contact the department office during college working hours.
 
 ## Hostel rules
 Hostel gates close at 8:30 pm.
@@ -34,10 +34,10 @@ The college office is open Monday to Friday from 9:00 am to 4:30 pm.
 Students can apply for scholarships through the student portal before the announced deadline.
 
 ## Placement cell
-The placement cell is located near the main auditorium.
+The placement cell is located near the AIDS Lab.
 
 ## Principal office
-The Principal's office is on the first floor of the administration building.
+The Principal's office is on the Ground floor of the administration building.
 
 ## Canteen timings
 The canteen is open from 8:00 am to 5:00 pm on working days.
