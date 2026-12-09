@@ -2,6 +2,16 @@ from pathlib import Path
 import re
 
 
+STOP_WORDS = {
+    "a", "an", "the", "is", "are", "am",
+    "what", "when", "where", "who", "how",
+    "do", "does", "can", "could",
+    "i", "me", "my", "you", "your",
+    "for", "to", "of", "in", "on", "about",
+    "please", "tell", "give"
+}
+
+
 def read_faq(path):
     sections = []
 
@@ -19,7 +29,13 @@ def read_faq(path):
 
 
 def words(text):
-    return set(re.findall(r"[a-z0-9]+", text.lower()))
+    all_words = re.findall(r"[a-z0-9]+", text.lower())
+
+    return {
+        word
+        for word in all_words
+        if word not in STOP_WORDS and len(word) > 1
+    }
 
 
 def find_answer(question, sections):
